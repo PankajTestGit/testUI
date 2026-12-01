@@ -1,0 +1,25 @@
+template:
+  name: cypress_template_3b8a9c00db2642bd93d93f5243f2257a
+  identifier: cypress_template_3b8a9c00db2642bd93d93f5243f2257a
+  versionLabel: v1
+  type: Stage
+  projectIdentifier: cypress_project_182a14c981b84e89a9327c5d6e29c935
+  orgIdentifier: default
+  tags: {}
+  spec:
+    type: Custom
+    spec:
+      execution:
+        steps:
+          - step:
+              name: cypress_template_3c73d1b6359f46fea1f1c92dfaba49e5
+              identifier: cypress_template_3c73d1b6359f46fea1f1c92dfaba49e5
+              template:
+                templateRef: cypress_template_3c73d1b6359f46fea1f1c92dfaba49e5
+                versionLabel: v12
+                gitBranch: main-patch-1
+    failureStrategies:
+      - onFailure:
+          errors: []
+          action:
+            type: MarkAsSuccess
