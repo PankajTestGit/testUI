@@ -1,0 +1,59 @@
+template:
+  name: cypress_template_6f7268bd7e6a45bdbd6a2e1555c91361
+  identifier: cypress_template_6f7268bd7e6a45bdbd6a2e1555c91361
+  versionLabel: v1.0
+  type: Stage
+  projectIdentifier: cypress_project_86c2ac0a66b04e55a1f0663f2d0cc2a2
+  orgIdentifier: default
+  tags: {}
+  spec:
+    type: Deployment
+    spec:
+      deploymentType: Kubernetes
+      service:
+        serviceRef: cypress_service_2ef5831bb18b4893893a16247961d178
+      environment:
+        environmentRef: cypress_env_3dd16cc816b34e268be868966e1f37a2
+        environmentInputs:
+          identifier: cypress_env_3dd16cc816b34e268be868966e1f37a2
+          type: Production
+          variables:
+            - name: var1
+              type: String
+              value: <+input>
+            - name: var2
+              type: String
+              value: <+input>
+        deployToAll: false
+        infrastructureDefinitions:
+          - identifier: cypress_infra_f58b9d0c81b54a589b8527a60d04fdc8
+            inputs:
+              identifier: cypress_infra_f58b9d0c81b54a589b8527a60d04fdc8
+              type: KubernetesDirect
+              spec:
+                connectorRef: <+input>
+                namespace: <+input>
+      execution:
+        steps:
+          - step:
+              name: Rollout Deployment
+              identifier: rolloutDeployment
+              type: K8sRollingDeploy
+              timeout: 10m
+              spec:
+                skipDryRun: false
+                pruningEnabled: false
+        rollbackSteps:
+          - step:
+              name: Rollback Rollout Deployment
+              identifier: rollbackRolloutDeployment
+              type: K8sRollingRollback
+              timeout: 10m
+              spec:
+                pruningEnabled: false
+    failureStrategies:
+      - onFailure:
+          errors:
+            - AllErrors
+          action:
+            type: StageRollback
