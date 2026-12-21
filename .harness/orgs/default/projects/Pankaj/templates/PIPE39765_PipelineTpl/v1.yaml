@@ -1,0 +1,17 @@
+template:
+  name: PIPE39765_PipelineTpl
+  identifier: PIPE39765_PipelineTpl
+  versionLabel: v1
+  type: Pipeline
+  projectIdentifier: Pankaj
+  orgIdentifier: default
+  tags: {}
+  spec:
+    stages:
+      - stage:
+          name: FromStageTpl
+          identifier: FromStageTpl
+          tags: {}
+          template:
+            templateRef: PIPE39765_Stage
+            versionLabel: v1
