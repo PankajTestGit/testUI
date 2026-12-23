@@ -1,0 +1,18 @@
+template:
+  name: cypress_template_d9f068d7b2bc441688e963b0b54617c7
+  identifier: cypress_template_d9f068d7b2bc441688e963b0b54617c7
+  versionLabel: v1
+  type: Pipeline
+  projectIdentifier: cypress_project_d4f7bcae5486475e85e86e19f8398956
+  orgIdentifier: default
+  tags: {}
+  spec:
+    stages:
+      - stage:
+          name: cypress_stage_08451182bfb244fc8831371dea07a2e1
+          identifier: cypress_stage_08451182bfb244fc8831371dea07a2e1
+          tags: {}
+          template:
+            templateRef: cypress_template_8f24137b8eb14a78af76acebd7a048d2
+            versionLabel: v1
+            gitBranch: main-patch-1
