@@ -1,0 +1,14 @@
+pipeline:
+  name: cypress_pipeline_01f6585dd1b6467d8d8d5c1fe844f518
+  identifier: cypress_pipeline_01f6585dd1b6467d8d8d5c1fe844f518
+  projectIdentifier: cypress_project_b262a4d84e2d442796d4bc60a409d30f
+  orgIdentifier: default
+  tags: {}
+  stages:
+    - stage:
+        name: cypress_stage_e15cb0689aa149d6ab767d34521532f3
+        identifier: cypress_stage_e15cb0689aa149d6ab767d34521532f3
+        tags: {}
+        template:
+          templateRef: cypress_template_684d376af4a24e25b419d49be0a39bd9
+          versionLabel: v1
