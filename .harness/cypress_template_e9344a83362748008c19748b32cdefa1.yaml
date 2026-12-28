@@ -1,0 +1,34 @@
+template:
+  name: cypress_template_e9344a83362748008c19748b32cdefa1
+  identifier: cypress_template_e9344a83362748008c19748b32cdefa1
+  versionLabel: v1
+  type: Stage
+  projectIdentifier: cypress_project_c1c9e09c6e6c4f55b8a0b68219184de8
+  orgIdentifier: default
+  tags: {}
+  spec:
+    type: Custom
+    spec:
+      execution:
+        steps:
+          - step:
+              type: ShellScript
+              name: Shell Script
+              identifier: ShellScript
+              spec:
+                shell: Bash
+                onDelegate: true
+                source:
+                  type: Inline
+                  spec:
+                    script: sleep 150s
+                environmentVariables: []
+                outputVariables: []
+              timeout: 10m
+    failureStrategies:
+      - onFailure:
+          errors:
+            - AllErrors
+          action:
+            type: StageRollback
+    variables: []
