@@ -1,0 +1,20 @@
+template:
+  name: cypress_template_8852a9ac57e446f1bceef07d4cd25f07
+  identifier: cypress_template_8852a9ac57e446f1bceef07d4cd25f07
+  versionLabel: v12
+  type: Step
+  projectIdentifier: cypress_project_ae83350b9ee74669a02e87b29dcf5940
+  orgIdentifier: default
+  tags: {}
+  spec:
+    timeout: 10m
+    type: ShellScript
+    spec:
+      shell: Bash
+      onDelegate: true
+      source:
+        type: Inline
+        spec:
+          script: echo 'hello'
+      environmentVariables: []
+      outputVariables: []
